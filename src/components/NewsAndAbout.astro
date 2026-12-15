@@ -31,7 +31,7 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
   }
   .news-badge { display: inline-block; font-size: 10px; font-weight: 500; padding: 1px 7px; border-radius: 99px; letter-spacing: 0.03em; flex-shrink: 0; text-align: center; }
   .news-icon { width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; color: var(--amber-600); }
-  .news-pagination { display: flex; align-items: center; gap: 14px; margin-top: 16px; }
+  .news-pagination { display: flex; align-items: center; gap: 14px; margin-top: 16px; max-width: 720px; }
   .news-page-btn {
     font-family: var(--font-body); font-size: 12px; font-weight: 500;
     color: var(--amber-600); background: transparent; border: 1px solid var(--amber-100);
@@ -61,7 +61,7 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
     <div>
       <p class="section-eyebrow">News</p>
       <h2 style="margin-bottom:20px;">Recent updates</h2>
-      <div id="news-list" style={`min-height: ${NEWS_PER_PAGE * 66}px`}>
+      <div id="news-list" style={`min-height: ${NEWS_PER_PAGE * 66}px; max-width: 720px;`}>
         {news.map((item, i) => {
           const page = Math.floor(i / NEWS_PER_PAGE);
           const posInPage = i % NEWS_PER_PAGE;
