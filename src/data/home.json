@@ -2,10 +2,12 @@
   "hero": {
     "pill": ["Human-centered AI", "Social Computing"],
     "name": "Nazmus Sakib",
-    "role": "CS PhD Student, UMBC",
+    "role": "PhD Candidate, Computer Science",
     "paragraphs": [
-      "I am a fourth-year Ph.D. student in Computer Science at the University of Maryland, Baltimore County (UMBC), and advised by Dr. Sanorita Dey. My research lies at the intersection of human-centered AI and social computing. I design, build, and study AI-assisted systems that support learning, reflection, and positive user experiences.",
-      "My current research examines communication in asynchronous AI interview systems and explores how these systems can be designed to enhance applicants’ agency, trust, and overall recruitment experience. I also investigate how AI-assisted systems can support reflection, learning, and collaboration."
+      "I am a fourth-year Ph.D. student in Computer Science at the University of Maryland, Baltimore County (UMBC), where I am advised by Dr. Sanorita Dey. My research examines how human agency can be preserved in human–AI interactions and how we can design human-centered AI systems to support it.",
+      "My current research has two threads. The first examines how to preserve human agency when AI leads the interaction, especially in high-stakes settings such as recruitment. I study how applicants perceive and experience AI-mediated job interviews and how AI interviewers communicate with them. My findings inform the design of both interview systems that give applicants more control over how they present themselves and tools that help them prepare for these interviews.",
+      "The second thread examines how to preserve human agency when people lead the interaction and AI plays a supporting role. Through empirical studies, I investigate when and how AI can support reflection, learning, and collaboration while leaving people in control of their own reasoning and decisions.",
+      "My research has appeared at CSCW, SIGCSE TS, GROUP, and AIED. My work on asynchronous AI interviewers received a Best Paper Award at CSCW 2026. I earned my M.Sc. in Computer Science from UMBC in May 2025. Before starting my Ph.D., I worked as a front-end developer at an organization that builds banking software."      
     ],
     "photo": "/photos/profile.jpg"
   },
@@ -15,15 +17,18 @@
     "linkedin": "https://www.linkedin.com/in/nazmussakib21/"
   },
   "news": [
+    { "date": "Dec 2026", "text": "Two of our posters have been accepted to SIGCSE TS 2027", "badge": "badge-purple", "label": "poster" },
+    { "date": "Nov 2026", "text": "I have successfully passed my Ph.D. dissertation proposal and became a Ph.D. candidate", "badge": "badge-amber", "label": "update" },
+    { "date": "Oct 2026", "text": "Presented our paper at ACM CSCW 2026 in Salt Lake City, UT", "badge": "badge-teal", "label": "presentation" },
     { "date": "Aug 2026", "text": "Our CSCW 2026 paper received the Best Paper Award (Top 1%)", "badge": "badge-amber", "label": "update" },
     { "date": "Aug 2026", "text": "Reviewed papers for ACM SIGCSE TS 2027", "badge": "badge-teal", "label": "presentation" },
-    { "date": "Jul 2026", "text": "Presented our paper at AIED 2026", "badge": "badge-teal", "label": "presentation" },
+    { "date": "Jul 2026", "text": "Presented our paper at AIED 2026 in Seoul, South Korea", "badge": "badge-teal", "label": "presentation" },
     { "date": "May 2026", "text": "Presented our poster at UMBC COEIT research day", "badge": "badge-teal", "label": "presentation" },
     { "date": "May 2026", "text": "Got selected as a student volunteer for AIED 2026", "badge": "badge-amber", "label": "update" },
     { "date": "Apr 2026", "text": "Reviewed papers for AIED 2026", "badge": "badge-amber", "label": "update" },
     { "date": "Mar 2026", "text": "Our paper has been accepted to AIED 2026", "badge": "badge-purple", "label": "paper" },
     { "date": "Mar 2026", "text": "Our paper has been accepted to CSCW 2026", "badge": "badge-amber", "label": "update" },
-    { "date": "Feb 2026", "text": "Presented our paper at ACM SIGCSE TS 2026", "badge": "badge-teal", "label": "presentation" },
+    { "date": "Feb 2026", "text": "Presented our paper at ACM SIGCSE TS 2026 in St. Louis, MO", "badge": "badge-teal", "label": "presentation" },
     { "date": "Jan 2026", "text": "Got selected as a student volunteer for ACM SIGCSE TS 2026", "badge": "badge-amber", "label": "update" },
     { "date": "Dec 2025", "text": "Our paper has been accepted to ACM SIGCSE TS 2026", "badge": "badge-purple", "label": "paper" }
 
