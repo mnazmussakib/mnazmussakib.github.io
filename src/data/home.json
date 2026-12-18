@@ -7,7 +7,7 @@
       "I am a fourth-year Ph.D. student in Computer Science at the University of Maryland, Baltimore County (UMBC), where I am advised by Dr. Sanorita Dey. My research examines how human agency can be preserved in human–AI interactions and how we can design human-centered AI systems to support it.",
       "My current research has two threads. The first examines how to preserve human agency when AI leads the interaction, especially in high-stakes settings such as recruitment. I study how applicants perceive and experience AI-mediated job interviews and how AI interviewers communicate with them. My findings inform the design of both interview systems that give applicants more control over how they present themselves and tools that help them prepare for these interviews.",
       "The second thread examines how to preserve human agency when people lead the interaction and AI plays a supporting role. Through empirical studies, I investigate when and how AI can support reflection, learning, and collaboration while leaving people in control of their own reasoning and decisions.",
-      "My research has appeared at CSCW, SIGCSE TS, GROUP, and AIED. My work on asynchronous AI interviewers received a Best Paper Award at CSCW 2026. I earned my M.Sc. in Computer Science from UMBC in May 2025. Before starting my Ph.D., I worked as a front-end developer at an organization that builds banking software."      
+      "My research has appeared at CHI, CSCW, GROUP, SIGCSE TS, and AIED. My work on asynchronous AI interviewers received a Best Paper Award at CSCW 2026. I earned my M.Sc. in Computer Science from UMBC in May 2025. Before starting my Ph.D., I worked as a front-end developer at an organization that builds banking software."      
     ],
     "photo": "/photos/profile.jpg"
   },
@@ -17,6 +17,7 @@
     "linkedin": "https://www.linkedin.com/in/nazmussakib21/"
   },
   "news": [
+    { "date": "Dec 2026", "text": "Two of our papers (one first-author, one co-author) have been accepted to CHI 2027", "badge": "badge-purple", "label": "paper" },
     { "date": "Dec 2026", "text": "Two of our posters have been accepted to SIGCSE TS 2027", "badge": "badge-purple", "label": "poster" },
     { "date": "Nov 2026", "text": "I have successfully passed my Ph.D. dissertation proposal and became a Ph.D. candidate", "badge": "badge-amber", "label": "update" },
     { "date": "Oct 2026", "text": "Presented our paper at ACM CSCW 2026 in Salt Lake City, UT", "badge": "badge-teal", "label": "presentation" },

@@ -28,7 +28,14 @@ const ADVISOR_URL = "https://userpages.cs.umbc.edu/sanorita/";
   }
   .hero h1 { margin-bottom: 4px; }
   .hero-role { font-size: 15px; color: var(--text-secondary); margin-bottom: 10px; font-family: var(--font-body); }
-  .hero-bio { font-size: 15px; line-height: 1.55; margin-bottom: 8px; max-width: 720px; }
+  .bio-box {
+    max-width: 720px; background: var(--amber-50); border: 1px solid var(--amber-100);
+    border-radius: var(--radius-lg); padding: 24px 28px;
+  }
+  .hero-bio {
+    font-size: 15px; line-height: 1.55; margin-bottom: 8px;
+    text-align: justify; text-justify: inter-word; hyphens: auto;
+  }
   .hero-bio:last-of-type { margin-bottom: 0; }
   .hero-bio :global(a) { color: var(--amber-600); text-decoration: underline; font-weight: 500; }
   .avatar {
@@ -60,12 +67,14 @@ const ADVISOR_URL = "https://userpages.cs.umbc.edu/sanorita/";
       </div>
       <h1>{hero.name}</h1>
       <p class="hero-role">{hero.role}</p>
-      {hero.paragraphs.map(p => (
-        <p class="hero-bio" set:html={p.replace(
-          ADVISOR_NAME,
-          `<a href="${ADVISOR_URL}" target="_blank" rel="noopener">${ADVISOR_NAME}</a>`
-        )} />
-      ))}
+      <div class="bio-box">
+        {hero.paragraphs.map(p => (
+          <p class="hero-bio" set:html={p.replace(
+            ADVISOR_NAME,
+            `<a href="${ADVISOR_URL}" target="_blank" rel="noopener">${ADVISOR_NAME}</a>`
+          )} />
+        ))}
+      </div>
     </div>
     <div class="avatar">
       {hero.photo

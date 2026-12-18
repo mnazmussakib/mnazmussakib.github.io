@@ -31,6 +31,34 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
   }
   .news-badge { display: inline-block; font-size: 10px; font-weight: 500; padding: 1px 7px; border-radius: 99px; letter-spacing: 0.03em; flex-shrink: 0; text-align: center; }
   .news-icon { width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; color: var(--amber-600); }
+  .news-expand {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 24px; height: 24px; flex-shrink: 0; padding: 0;
+    background: transparent; border: 1px solid var(--border); border-radius: var(--radius-sm);
+    color: var(--text-tertiary); cursor: pointer; transition: all 0.15s;
+  }
+  .news-expand:hover { background: var(--amber-50); border-color: var(--amber-200); color: var(--amber-600); }
+  .news-expand svg { width: 13px; height: 13px; }
+  .news-modal {
+    position: fixed; inset: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+  }
+  .news-modal[hidden] { display: none; }
+  .news-modal-backdrop { position: absolute; inset: 0; background: rgba(20,30,45,0.45); }
+  .news-modal-card {
+    position: relative; background: var(--bg-surface); border-radius: var(--radius-lg);
+    max-width: 440px; width: 100%; padding: 28px 28px 24px; box-shadow: 0 20px 60px rgba(20,30,45,0.25);
+  }
+  .news-modal-close {
+    position: absolute; top: 14px; right: 14px; width: 28px; height: 28px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--bg-muted); border: none; border-radius: 50%;
+    color: var(--text-secondary); font-size: 18px; line-height: 1; cursor: pointer;
+  }
+  .news-modal-close:hover { background: var(--border); }
+  .news-modal-date { display: block; font-size: 12px; color: var(--text-tertiary); margin-bottom: 10px; }
+  .news-modal-text { font-size: 14px; line-height: 1.7; color: var(--text-primary); margin-bottom: 14px; }
+  .news-modal-badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 99px; letter-spacing: 0.03em; }
   .news-pagination { display: flex; align-items: center; gap: 14px; margin-top: 16px; max-width: 720px; }
   .news-page-btn {
     font-family: var(--font-body); font-size: 12px; font-weight: 500;
@@ -85,6 +113,14 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
                 {item.text}
               </span>
               <span class={`news-badge ${item.badge}`}>{item.label}</span>
+              <button type="button" class="news-expand" aria-label="View full update">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 3H5a2 2 0 0 0-2 2v3"/>
+                  <path d="M16 3h3a2 2 0 0 1 2 2v3"/>
+                  <path d="M8 21H5a2 2 0 0 1-2-2v-3"/>
+                  <path d="M16 21h3a2 2 0 0 0 2-2v-3"/>
+                </svg>
+              </button>
             </div>
           );
         })}
@@ -128,6 +164,16 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
   </div>
 </section>
 
+<div id="news-modal" class="news-modal" hidden>
+  <div class="news-modal-backdrop"></div>
+  <div class="news-modal-card">
+    <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
+    <span class="news-modal-date"></span>
+    <p class="news-modal-text"></p>
+    <span class="news-modal-badge"></span>
+  </div>
+</div>
+
 <script>
   const items = Array.from(document.querySelectorAll('#news-list .news-item'));
   const prevBtn = document.getElementById('news-prev');
@@ -152,6 +198,32 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
     });
     nextBtn.addEventListener('click', () => {
       if (currentPage < totalPages - 1) { currentPage++; render(); }
+    });
+  }
+
+  const modal = document.getElementById('news-modal');
+  if (modal) {
+    const modalDate = modal.querySelector('.news-modal-date');
+    const modalText = modal.querySelector('.news-modal-text');
+    const modalBadge = modal.querySelector('.news-modal-badge');
+    const closeModal = () => { modal.hidden = true; };
+
+    document.querySelectorAll('.news-expand').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.news-item');
+        const badgeEl = item.querySelector('.news-badge');
+        modalDate.textContent = item.querySelector('.news-date').textContent;
+        modalText.textContent = item.querySelector('.news-text').textContent.trim();
+        modalBadge.textContent = badgeEl.textContent;
+        modalBadge.className = `news-modal-badge ${badgeEl.classList[1] || ''}`;
+        modal.hidden = false;
+      });
+    });
+
+    modal.querySelector('.news-modal-close').addEventListener('click', closeModal);
+    modal.querySelector('.news-modal-backdrop').addEventListener('click', closeModal);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) closeModal();
     });
   }
 </script>
