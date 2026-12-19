@@ -8,6 +8,11 @@ status: "active"
 # tags: ["mixed-methods", "field study"]
 summary: "How people and AI collaborate on complex, high-stakes tasks — and where that breaks down."
 pubs:
+  - title: "From Acknowledgment to Attraction: Impression Management in Avatar-Based AI Interviews"
+    venue: "ACM CHI 2027"
+    pdf: null
+    talk: null
+    status: "Accepted"
   - title: "Expecting Too Much, Getting Too Little: Exploring the Challenges and Design Opportunities of Asynchronous AI Interviewers"
     venue: "CSCW 2026"
     pdf: "/files/Interviewer_CSCW_2026.pdf"

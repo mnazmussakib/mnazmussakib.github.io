@@ -57,6 +57,7 @@ const publications = publicationsData.years;
               {pub.badge && pub.type && <span class={`tag ${pub.badge}`}>{pub.type}</span>}
               {!pub.badge && pub.type && <span class="tag">{pub.type}</span>}
               {pub.award && <span class="tag badge-amber">{pub.award}</span>}
+              {pub.status && <span class="tag badge-purple">{pub.status}</span>}
             </div>
           </div>
           <div class="pub-links">

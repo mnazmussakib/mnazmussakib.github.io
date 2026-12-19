@@ -25,6 +25,11 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
     18% { background: transparent; border-left-color: transparent; }
   }
   .news-date { font-size: 12px; color: var(--text-tertiary); min-width: 75px; font-family: var(--font-body); flex-shrink: 0; }
+  .news-keyword {
+    display: inline-block; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.03em;
+    padding: 2px 8px; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-muted);
+    color: var(--text-tertiary); flex-shrink: 0; min-width: 62px; text-align: center;
+  }
   .news-text {
     font-size: 13px; color: var(--text-secondary); line-height: 1.5; flex: 1;
     display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
@@ -56,7 +61,13 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
     color: var(--text-secondary); font-size: 18px; line-height: 1; cursor: pointer;
   }
   .news-modal-close:hover { background: var(--border); }
-  .news-modal-date { display: block; font-size: 12px; color: var(--text-tertiary); margin-bottom: 10px; }
+  .news-modal-date { display: inline-block; font-size: 12px; color: var(--text-tertiary); margin-bottom: 10px; margin-right: 8px; }
+  .news-modal-keyword {
+    display: inline-block; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.03em;
+    padding: 2px 8px; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-muted);
+    color: var(--text-tertiary); margin-bottom: 10px;
+  }
+  .news-modal-keyword[hidden] { display: none; }
   .news-modal-text { font-size: 14px; line-height: 1.7; color: var(--text-primary); margin-bottom: 14px; }
   .news-modal-badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 99px; letter-spacing: 0.03em; }
   .news-pagination { display: flex; align-items: center; gap: 14px; margin-top: 16px; max-width: 720px; }
@@ -101,6 +112,7 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
               style={`animation-delay: ${delay}ms;${page === 0 ? '' : ' display:none;'}`}
             >
               <span class="news-date">{item.date}</span>
+              {item.keyword && <span class="news-keyword">{item.keyword}</span>}
               <span class="news-text">
                 {item.text.toLowerCase().includes('award') && (
                   <svg class="news-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -169,6 +181,7 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
   <div class="news-modal-card">
     <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
     <span class="news-modal-date"></span>
+    <span class="news-modal-keyword"></span>
     <p class="news-modal-text"></p>
     <span class="news-modal-badge"></span>
   </div>
@@ -204,6 +217,7 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
   const modal = document.getElementById('news-modal');
   if (modal) {
     const modalDate = modal.querySelector('.news-modal-date');
+    const modalKeyword = modal.querySelector('.news-modal-keyword');
     const modalText = modal.querySelector('.news-modal-text');
     const modalBadge = modal.querySelector('.news-modal-badge');
     const closeModal = () => { modal.hidden = true; };
@@ -212,7 +226,10 @@ const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
       btn.addEventListener('click', () => {
         const item = btn.closest('.news-item');
         const badgeEl = item.querySelector('.news-badge');
+        const keywordEl = item.querySelector('.news-keyword');
         modalDate.textContent = item.querySelector('.news-date').textContent;
+        modalKeyword.textContent = keywordEl ? keywordEl.textContent : '';
+        modalKeyword.hidden = !keywordEl;
         modalText.textContent = item.querySelector('.news-text').textContent.trim();
         modalBadge.textContent = badgeEl.textContent;
         modalBadge.className = `news-modal-badge ${badgeEl.classList[1] || ''}`;

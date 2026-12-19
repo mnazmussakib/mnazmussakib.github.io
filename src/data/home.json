@@ -17,21 +17,21 @@
     "linkedin": "https://www.linkedin.com/in/nazmussakib21/"
   },
   "news": [
-    { "date": "Dec 2026", "text": "Two of our papers “From Acknowledgment to Attraction: Impression Management in Avatar-Based AI Interviews” (first-authored) and “Knowing When to Step In: Understanding Facilitation Contexts, Actions, and Responses in Collaborative Visualization Sensemaking” (co-authored) have been accepted to 𝗔𝗖𝗠 𝗖𝗛𝗜 𝟮𝟬𝟮𝟳! ", "badge": "badge-purple", "label": "paper" },
-    { "date": "Dec 2026", "text": "Two of our posters have been accepted to SIGCSE TS 2027", "badge": "badge-purple", "label": "poster" },
-    { "date": "Nov 2026", "text": "I have successfully passed my Ph.D. dissertation proposal and became a Ph.D. candidate", "badge": "badge-amber", "label": "update" },
-    { "date": "Oct 2026", "text": "Presented our paper at ACM CSCW 2026 in Salt Lake City, UT", "badge": "badge-teal", "label": "presentation" },
-    { "date": "Aug 2026", "text": "Our CSCW 2026 paper received the Best Paper Award (Top 1%)", "badge": "badge-amber", "label": "update" },
-    { "date": "Aug 2026", "text": "Reviewed papers for ACM SIGCSE TS 2027", "badge": "badge-teal", "label": "presentation" },
-    { "date": "Jul 2026", "text": "Presented our paper at AIED 2026 in Seoul, South Korea", "badge": "badge-teal", "label": "presentation" },
-    { "date": "May 2026", "text": "Presented our poster at UMBC COEIT research day", "badge": "badge-teal", "label": "presentation" },
-    { "date": "May 2026", "text": "Got selected as a student volunteer for AIED 2026", "badge": "badge-amber", "label": "update" },
-    { "date": "Apr 2026", "text": "Reviewed papers for AIED 2026", "badge": "badge-amber", "label": "update" },
-    { "date": "Mar 2026", "text": "Our paper has been accepted to AIED 2026", "badge": "badge-purple", "label": "paper" },
-    { "date": "Mar 2026", "text": "Our paper has been accepted to CSCW 2026", "badge": "badge-amber", "label": "update" },
-    { "date": "Feb 2026", "text": "Presented our paper at ACM SIGCSE TS 2026 in St. Louis, MO", "badge": "badge-teal", "label": "presentation" },
-    { "date": "Jan 2026", "text": "Got selected as a student volunteer for ACM SIGCSE TS 2026", "badge": "badge-amber", "label": "update" },
-    { "date": "Dec 2025", "text": "Our paper has been accepted to ACM SIGCSE TS 2026", "badge": "badge-purple", "label": "paper" }
+    { "date": "Dec 2026", "keyword": "CHI", "text": "Two of our papers “From Acknowledgment to Attraction: Impression Management in Avatar-Based AI Interviews” (first-authored) and “Knowing When to Step In: Understanding Facilitation Contexts, Actions, and Responses in Collaborative Visualization Sensemaking” (co-authored) have been accepted to 𝗔𝗖𝗠 𝗖𝗛𝗜 𝟮𝟬𝟮𝟳! ", "badge": "badge-purple", "label": "paper" },
+    { "date": "Dec 2026", "keyword": "SIGCSE", "text": "Two of our posters have been accepted to SIGCSE TS 2027", "badge": "badge-purple", "label": "poster" },
+    { "date": "Nov 2026", "keyword": "Milestone", "text": "I have successfully passed my Ph.D. dissertation proposal and became a Ph.D. candidate", "badge": "badge-amber", "label": "update" },
+    { "date": "Oct 2026", "keyword": "CSCW", "text": "Presented our paper at ACM CSCW 2026 in Salt Lake City, UT", "badge": "badge-teal", "label": "presentation" },
+    { "date": "Aug 2026", "keyword": "Award", "text": "Our CSCW 2026 paper received the Best Paper Award (Top 1%)", "badge": "badge-amber", "label": "update" },
+    { "date": "Aug 2026", "keyword": "Review", "text": "Reviewed papers for ACM SIGCSE TS 2027", "badge": "badge-teal", "label": "presentation" },
+    { "date": "Jul 2026", "keyword": "AIED", "text": "Presented our paper at AIED 2026 in Seoul, South Korea", "badge": "badge-teal", "label": "presentation" },
+    { "date": "May 2026", "keyword": "Poster", "text": "Presented our poster at UMBC COEIT research day", "badge": "badge-teal", "label": "presentation" },
+    { "date": "May 2026", "keyword": "Volunteer", "text": "Got selected as a student volunteer for AIED 2026", "badge": "badge-amber", "label": "update" },
+    { "date": "Apr 2026", "keyword": "Review", "text": "Reviewed papers for AIED 2026", "badge": "badge-amber", "label": "update" },
+    { "date": "Mar 2026", "keyword": "AIED", "text": "Our paper has been accepted to AIED 2026", "badge": "badge-purple", "label": "paper" },
+    { "date": "Mar 2026", "keyword": "CSCW", "text": "Our paper has been accepted to CSCW 2026", "badge": "badge-amber", "label": "update" },
+    { "date": "Feb 2026", "keyword": "SIGCSE", "text": "Presented our paper at ACM SIGCSE TS 2026 in St. Louis, MO", "badge": "badge-teal", "label": "presentation" },
+    { "date": "Jan 2026", "keyword": "Volunteer", "text": "Got selected as a student volunteer for ACM SIGCSE TS 2026", "badge": "badge-amber", "label": "update" },
+    { "date": "Dec 2025", "keyword": "SIGCSE", "text": "Our paper has been accepted to ACM SIGCSE TS 2026", "badge": "badge-purple", "label": "paper" }
 
   ]
 }

@@ -20,6 +20,7 @@ const research = defineCollection({
           page: z.string().nullable().default(null),
           code: z.string().nullable().default(null),
           talk: z.string().nullable().default(null),
+          status: z.string().nullable().default(null),
         })
       )
       .default([]),

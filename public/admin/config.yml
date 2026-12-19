@@ -53,6 +53,7 @@ collections:
             summary: "{{fields.date}} — {{fields.text}}"
             fields:
               - { label: "Date", name: "date", widget: string, hint: "e.g. May 2025" }
+              - { label: "Keyword", name: "keyword", widget: string, required: false, hint: "One word, e.g. CHI, CSCW, Award" }
               - { label: "Text", name: "text", widget: string }
               - label: "Badge color"
                 name: "badge"
@@ -82,12 +83,13 @@ collections:
                   - { label: "Title", name: "title", widget: string }
                   - { label: "Authors", name: "authors", widget: string }
                   - { label: "Venue", name: "venue", widget: string }
-                  - { label: "Type", name: "type", widget: string, hint: "e.g. Full paper, Workshop paper, Preprint" }
+                  - { label: "Conference + year tag", name: "type", widget: string, required: false, hint: "e.g. CSCW 2026, CHI 2027" }
                   - label: "Badge color"
                     name: "badge"
                     widget: select
                     options: ["badge-amber", "badge-teal", "badge-coral", "badge-purple"]
                     required: false
+                  - { label: "Status (for not-yet-published work)", name: "status", widget: string, required: false, hint: "e.g. Accepted" }
                   - { label: "PDF", name: "pdf", widget: file, required: false, media_folder: "/public/files", public_folder: "/files", hint: "Upload the paper PDF" }
                   - { label: "Details page URL", name: "page", widget: string, required: false, hint: "e.g. /publications/my-paper-slug" }
                   - { label: "Code link", name: "code", widget: string, required: false }
@@ -127,6 +129,7 @@ collections:
         fields:
           - { label: "Title", name: "title", widget: string }
           - { label: "Venue", name: "venue", widget: string }
+          - { label: "Status (for not-yet-published work)", name: "status", widget: string, required: false, hint: "e.g. Accepted" }
           - { label: "PDF", name: "pdf", widget: file, required: false, media_folder: "/public/files", public_folder: "/files", hint: "Upload the paper PDF" }
           - { label: "Details page URL", name: "page", widget: string, required: false, hint: "e.g. /publications/my-paper-slug" }
           - { label: "Code link", name: "code", widget: string, required: false }
